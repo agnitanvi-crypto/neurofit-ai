@@ -1,0 +1,28 @@
+{
+  "name": "health-compass-ml-backend",
+  "version": "1.0.0",
+  "description": "Machine Learning backend for health risk prediction",
+  "main": "index.ts",
+  "scripts": {
+    "train:hypertension": "cd ml-model/train && python train_hypertension.py",
+    "train:diabetes": "cd ml-model/train && python train_diabetes.py",
+    "train:all": "npm run train:hypertension && npm run train:diabetes",
+    "predict:test": "ts-node ml-model/examples/test-predictions.ts"
+  },
+  "keywords": [
+    "machine-learning",
+    "health",
+    "prediction",
+    "tensorflow"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.10.0"
+  }
+}

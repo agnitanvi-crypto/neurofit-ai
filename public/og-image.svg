@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d9488;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14b8a6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#5eead4;stop-opacity:0.2" />
+      <stop offset="50%" style="stop-color:#a5f3fc;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#5eead4;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="100" cy="100" r="150" fill="#0f766e" opacity="0.3"/>
+  <circle cx="1100" cy="530" r="180" fill="#0f766e" opacity="0.3"/>
+  
+  <!-- Main content area -->
+  <rect x="80" y="120" width="1040" height="390" rx="20" fill="#fff" opacity="0.98"/>
+  
+  <!-- Brain icon -->
+  <g transform="translate(150, 250)">
+    <path d="M50 10c-15 0-27 4.5-36 12-9-7.5-21-12-36-12-24.9 0-45 20.1-45 45 0 12 4.5 22.5 12 30-7.5 9-12 21-12 36 0 24.9 20.1 45 45 45 12 0 22.5-4.5 30-12 9 7.5 21 12 36 12 24.9 0 45-20.1 45-45 0-15-4.5-27-12-36 7.5-7.5 12-18 12-30 0-24.9-20.1-45-45-45z" 
+          fill="none" stroke="#0d9488" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-10" cy="20" r="6" fill="#14b8a6"/>
+    <circle cx="30" cy="20" r="6" fill="#14b8a6"/>
+    <circle cx="10" cy="45" r="8" fill="#0d9488"/>
+    <path d="M-5 30 Q10 28 25 30" fill="none" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Text content -->
+  <text x="350" y="260" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="72" font-weight="800" fill="#0f172a">
+    NeuroFit AI
+  </text>
+  
+  <text x="350" y="330" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="500" fill="#475569">
+    AI-Powered Health Intelligence
+  </text>
+  
+  <text x="350" y="390" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="400" fill="#64748b">
+    Track metrics · Get insights · Achieve goals
+  </text>
+  
+  <!-- Feature badges -->
+  <rect x="350" y="420" width="140" height="42" rx="21" fill="url(#accentGrad)"/>
+  <text x="420" y="447" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#0f766e" text-anchor="middle">
+    📊 Analytics
+  </text>
+  
+  <rect x="510" y="420" width="120" height="42" rx="21" fill="url(#accentGrad)"/>
+  <text x="570" y="447" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#0f766e" text-anchor="middle">
+    🧠 AI Insights
+  </text>
+  
+  <rect x="650" y="420" width="110" height="42" rx="21" fill="url(#accentGrad)"/>
+  <text x="705" y="447" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#0f766e" text-anchor="middle">
+    🎯 Goals
+  </text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "model_name": "Diabetes Risk Prediction - Random Forest (Optimized)",
+  "dataset": "Pima Indians Diabetes Dataset",
+  "source": "National Institute of Diabetes",
+  "samples": 768,
+  "original_features": 8,
+  "engineered_features": 15,
+  "feature_names": [
+    "pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree",
+    "age",
+    "glucose_bmi",
+    "age_bmi",
+    "glucose_age",
+    "insulin_glucose_ratio",
+    "bmi_age_product",
+    "age_group",
+    "bmi_category"
+  ],
+  "test_accuracy": 0.7467532467532467,
+  "sensitivity": 0.6111111111111112,
+  "specificity": 0.82,
+  "model_file": "diabetes_risk_model_optimized.pkl",
+  "scaler_file": "diabetes_scaler_optimized.pkl",
+  "imputer_file": "diabetes_imputer.pkl",
+  "techniques_used": [
+    "Missing value imputation",
+    "Feature engineering (interactions, ratios)",
+    "Hyperparameter tuning (GridSearchCV)",
+    "Multiple algorithms (RF, GB)",
+    "Ensemble learning (Voting)",
+    "Cross-validation"
+  ]
+}

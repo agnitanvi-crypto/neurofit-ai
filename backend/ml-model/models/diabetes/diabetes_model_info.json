@@ -1,0 +1,54 @@
+{
+  "model_name": "Diabetes Risk Prediction - Random Forest",
+  "dataset": "Pima Indians Diabetes Dataset",
+  "source": "National Institute of Diabetes",
+  "samples": 768,
+  "features": [
+    "pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree",
+    "age"
+  ],
+  "test_accuracy": 0.7532467532467533,
+  "train_accuracy": 0.9022801302931596,
+  "feature_importance": [
+    {
+      "feature": "glucose",
+      "importance": 0.33185822849475277
+    },
+    {
+      "feature": "bmi",
+      "importance": 0.16643719531876486
+    },
+    {
+      "feature": "age",
+      "importance": 0.13074555274841326
+    },
+    {
+      "feature": "diabetes_pedigree",
+      "importance": 0.10403291846489716
+    },
+    {
+      "feature": "pregnancies",
+      "importance": 0.07190231079256053
+    },
+    {
+      "feature": "blood_pressure",
+      "importance": 0.06725494936161552
+    },
+    {
+      "feature": "insulin",
+      "importance": 0.06699656787517867
+    },
+    {
+      "feature": "skin_thickness",
+      "importance": 0.06077227694381713
+    }
+  ],
+  "model_file": "diabetes_risk_model.pkl",
+  "scaler_file": "diabetes_scaler.pkl"
+}

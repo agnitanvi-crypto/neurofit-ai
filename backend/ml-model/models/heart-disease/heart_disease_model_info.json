@@ -1,0 +1,85 @@
+{
+  "model_name": "Heart Disease Risk Prediction",
+  "dataset": "Cleveland Clinic Heart Disease Dataset",
+  "samples": 303,
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal",
+    "age_chol_interaction",
+    "bp_age_ratio",
+    "max_hr_age",
+    "chol_risk",
+    "bp_risk",
+    "age_group",
+    "poor_exercise_capacity",
+    "comprehensive_risk"
+  ],
+  "target": "Heart disease presence (0=no, 1=yes)",
+  "trained_at": "2026-04-13T02:55:05.818275",
+  "metrics": {
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.8852459016393442,
+    "train_roc_auc": 1.0,
+    "test_roc_auc": 0.9666666666666667,
+    "feature_importance": [
+      {
+        "feature": "comprehensive_risk",
+        "importance": 0.20468446471104979
+      },
+      {
+        "feature": "cp",
+        "importance": 0.10193514822302754
+      },
+      {
+        "feature": "oldpeak",
+        "importance": 0.08670744451865885
+      },
+      {
+        "feature": "poor_exercise_capacity",
+        "importance": 0.07508972123544053
+      },
+      {
+        "feature": "age",
+        "importance": 0.05897120460439477
+      },
+      {
+        "feature": "ca",
+        "importance": 0.055097509695338893
+      },
+      {
+        "feature": "trestbps",
+        "importance": 0.05411155491717035
+      },
+      {
+        "feature": "thalach",
+        "importance": 0.05144796133371673
+      },
+      {
+        "feature": "age_chol_interaction",
+        "importance": 0.05034099590302145
+      },
+      {
+        "feature": "chol",
+        "importance": 0.0496155198637099
+      }
+    ],
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_leaf": 2,
+      "min_samples_split": 5,
+      "n_estimators": 200
+    }
+  },
+  "model_type": "Random Forest Classifier"
+}

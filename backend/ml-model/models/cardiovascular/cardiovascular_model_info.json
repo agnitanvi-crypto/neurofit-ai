@@ -1,0 +1,90 @@
+{
+  "model_name": "Cardiovascular Risk Prediction",
+  "dataset": "Framingham Heart Study Structure",
+  "samples": 4240,
+  "features": [
+    "age",
+    "sex",
+    "cigsPerDay",
+    "BPMeds",
+    "prevalentStroke",
+    "prevalentHyp",
+    "diabetes",
+    "totChol",
+    "sysBP",
+    "diaBP",
+    "BMI",
+    "heartRate",
+    "glucose",
+    "pulse_pressure",
+    "map",
+    "bmi_age",
+    "glucose_bmi",
+    "hypertension_stage",
+    "obesity",
+    "high_glucose",
+    "high_chol",
+    "smoker",
+    "heavy_smoker",
+    "metabolic_syndrome_score",
+    "age_group",
+    "cv_risk_score"
+  ],
+  "target": "10-year coronary heart disease risk (0=low, 1=high)",
+  "trained_at": "2026-04-13T02:55:56.046070",
+  "metrics": {
+    "train_accuracy": 0.9994103773584906,
+    "test_accuracy": 0.9492924528301887,
+    "train_roc_auc": 1.0,
+    "test_roc_auc": 0.9835841313269494,
+    "feature_importance": [
+      {
+        "feature": "cv_risk_score",
+        "importance": 0.27767287211289504
+      },
+      {
+        "feature": "prevalentHyp",
+        "importance": 0.10130358733368039
+      },
+      {
+        "feature": "age",
+        "importance": 0.07867843924460466
+      },
+      {
+        "feature": "age_group",
+        "importance": 0.06019758699835895
+      },
+      {
+        "feature": "sysBP",
+        "importance": 0.05204108147827992
+      },
+      {
+        "feature": "metabolic_syndrome_score",
+        "importance": 0.046638639346224635
+      },
+      {
+        "feature": "glucose",
+        "importance": 0.04097846788156824
+      },
+      {
+        "feature": "bmi_age",
+        "importance": 0.037282060557488686
+      },
+      {
+        "feature": "sex",
+        "importance": 0.03726521075719753
+      },
+      {
+        "feature": "totChol",
+        "importance": 0.03493995372041438
+      }
+    ],
+    "best_params": {
+      "max_depth": 20,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 300
+    }
+  },
+  "model_type": "Random Forest Classifier"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "NeuroFit AI",
+  "short_name": "NeuroFit",
+  "description": "AI-Powered Health Intelligence Platform - Track your health metrics, activity, nutrition, and sleep with personalized AI insights",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d9488",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "apple touch icon"
+    }
+  ],
+  "categories": ["health", "fitness", "lifestyle", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your health dashboard",
+      "url": "/dashboard",
+      "icons": []
+    },
+    {
+      "name": "Add Health Data",
+      "short_name": "Add Data",
+      "description": "Log health metrics",
+      "url": "/health-metrics",
+      "icons": []
+    },
+    {
+      "name": "AI Insights",
+      "short_name": "Insights",
+      "description": "View AI-powered insights",
+      "url": "/ai-insights",
+      "icons": []
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
